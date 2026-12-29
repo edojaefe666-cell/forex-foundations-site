@@ -14,6 +14,10 @@ Purpose: prevent repeated, thin, or near-duplicate articles. Entries record topi
 | 2026-12-29 | forex-trading-sessions-liquidity.html | Trading sessions, liquidity and spreads | Regional sessions, overlap, liquidity concepts, spread variability and observation |
 | 2026-12-29 | forex-orders-execution-slippage.html | Order types and execution | Market, limit and stop orders, slippage, execution uncertainty and demo practice |
 
+| 2026-12-29 | forex-trading-journal-beginners.html | Forex trading journal | Recording context, plans, execution, emotions, rule adherence and structured review |
+| 2026-12-29 | forex-demo-trading-backtesting.html | Demo trading and backtesting | Simulated practice, historical testing, hindsight bias, realistic costs and sample limitations |
+| 2026-12-29 | forex-trading-psychology-beginners.html | Trading psychology | FOMO, fear, greed, revenge trading, patience, routines and wellbeing |
+
 ## Editorial rules
 
 - Check existing filenames, headings and learning intent before selecting a topic.
