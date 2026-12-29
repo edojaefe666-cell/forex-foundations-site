@@ -10,6 +10,9 @@ Purpose: prevent repeated, thin, or near-duplicate articles. Entries record topi
 | 2026-12-29 | forex-candlestick-charts.html | Candlestick chart reading | OHLC, bodies, wicks, timeframes and contextual reading |
 | 2026-12-29 | forex-support-resistance-trends.html | Trends and support/resistance | Market structure, zones, ranges, breakouts and chart marking |
 | 2026-12-29 | forex-trade-plan-risk-management.html | Trade planning and risk management | Written plans, position-size concepts, stop limitations and risk/reward |
+| 2026-12-29 | forex-economic-calendar-fundamentals.html | Economic calendars and fundamentals | Calendar fields, forecasts versus actuals, event context and cautious preparation |
+| 2026-12-29 | forex-trading-sessions-liquidity.html | Trading sessions, liquidity and spreads | Regional sessions, overlap, liquidity concepts, spread variability and observation |
+| 2026-12-29 | forex-orders-execution-slippage.html | Order types and execution | Market, limit and stop orders, slippage, execution uncertainty and demo practice |
 
 ## Editorial rules
 
