@@ -11,12 +11,14 @@ Purpose: prevent repeated, thin, or near-duplicate articles. Entries record topi
 | 2026-12-29 | forex-support-resistance-trends.html | Trends and support/resistance | Market structure, zones, ranges, breakouts and chart marking |
 | 2026-12-29 | forex-trade-plan-risk-management.html | Trade planning and risk management | Written plans, position-size concepts, stop limitations and risk/reward |
 | 2026-12-29 | forex-economic-calendar-fundamentals.html | Economic calendars and fundamentals | Calendar fields, forecasts versus actuals, event context and cautious preparation |
-| 2026-12-29 | forex-trading-sessions-liquidity.html | Trading sessions, liquidity and spreads | Regional sessions, overlap, liquidity concepts, spread variability and observation |
-| 2026-12-29 | forex-orders-execution-slippage.html | Order types and execution | Market, limit and stop orders, slippage, execution uncertainty and demo practice |
-
-| 2026-12-29 | forex-trading-journal-beginners.html | Forex trading journal | Recording context, plans, execution, emotions, rule adherence and structured review |
-| 2026-12-29 | forex-demo-trading-backtesting.html | Demo trading and backtesting | Simulated practice, historical testing, hindsight bias, realistic costs and sample limitations |
-| 2026-12-29 | forex-trading-psychology-beginners.html | Trading psychology | FOMO, fear, greed, revenge trading, patience, routines and wellbeing |
+| 2026-12-29 | forex-trading-sessions-liquidity.html | Trading sessions, liquidity and spreads | Regional sessions, liquidity concepts, spread variability and observation |
+| 2026-12-29 | forex-orders-execution-slippage.html | Order types and execution | Market, limit and stop orders, slippage and execution uncertainty |
+| 2026-12-29 | forex-trading-journal-beginners.html | Forex trading journal | Recording context, plans, execution, emotions and structured review |
+| 2026-12-29 | forex-demo-trading-backtesting.html | Demo trading and backtesting | Simulated practice, hindsight bias, realistic costs and sample limitations |
+| 2026-12-29 | forex-trading-psychology-beginners.html | Trading psychology | FOMO, fear, greed, revenge trading, patience and routines |
+| 2026-12-30 | forex-broker-due-diligence.html | Broker due diligence | Legal-entity checks, independent regulatory registers, product terms, costs, withdrawals and warning signs |
+| 2026-12-30 | forex-overnight-financing-swap.html | Overnight financing and rollover | Swap terminology, provider cut-offs, rate schedules, hypothetical calculations and holding costs |
+| 2026-12-30 | forex-currency-correlation-exposure.html | Currency correlation and exposure | Correlation limits, changing relationships and overlapping currency risk |
 
 ## Editorial rules
 
