@@ -20,6 +20,10 @@ Purpose: prevent repeated, thin, or near-duplicate articles. Entries record topi
 | 2026-12-30 | forex-overnight-financing-swap.html | Overnight financing and rollover | Swap terminology, provider cut-offs, rate schedules, hypothetical calculations and holding costs |
 | 2026-12-30 | forex-currency-correlation-exposure.html | Currency correlation and exposure | Correlation limits, changing relationships and overlapping currency risk |
 
+| 2027-01-01 | forex-margin-margin-call-liquidation.html | Margin, margin calls and liquidation | Used/free margin, margin level, stop-out rules and leveraged-account equity risk |
+| 2027-01-01 | forex-central-bank-policy-interest-rates.html | Central-bank policy and currency pricing | Interest-rate expectations, policy communication and uncertain market reactions |
+| 2027-01-01 | forex-multiple-timeframe-analysis.html | Multiple-timeframe chart analysis | Chart intervals, context versus detail, conflicting observations and analysis limitations |
+
 ## Editorial rules
 
 - Check existing filenames, headings and learning intent before selecting a topic.
